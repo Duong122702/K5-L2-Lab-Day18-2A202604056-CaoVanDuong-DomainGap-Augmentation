@@ -1,7 +1,5 @@
 # Báo cáo Day 18
 
-Giữ đúng bốn mục dưới đây. Mỗi mục cần ít nhất 80 ký tự văn xuôi. Bảng, tiêu đề và dòng gợi ý không được tính. Thay các dấu `…` ở chỗ cần điền.
-
 Mã số: 2A202604056
 Link fork GitHub: https://github.com/Duong122702/K5-L2-Lab-Day18-2A202604056-CaoVanDuong-DomainGap-Augmentation
 Nơi train và thiết bị (CPU/GPU): Google Colab, GPU NVIDIA T4
