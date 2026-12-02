@@ -1,0 +1,20 @@
+{
+  "note": "Augmentation nâng cao: dán người và xe cắt từ simulator vào bản sao ảnh thật, vì tập train thật chỉ có 7 person nên AP50 person dễ thấp.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 1.0
+  },
+  "offline": {
+    "copies": 1,
+    "paste_person": 3,
+    "paste_car": 2,
+    "apply_to": "real"
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

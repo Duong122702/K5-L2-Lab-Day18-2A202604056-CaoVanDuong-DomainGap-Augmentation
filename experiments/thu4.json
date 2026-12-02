@@ -1,0 +1,15 @@
+{
+  "note": "Augmentation nâng cao: thêm mosaic vào thu3. Ghép 4 ảnh làm vật nhỏ đi và nhiều vật hơn mỗi ảnh, kỳ vọng tìm được xe và người ở xa tốt hơn.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 1.0
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

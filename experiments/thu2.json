@@ -1,0 +1,12 @@
+{
+  "note": "Giảm ảnh mô phỏng từ 200 xuống 100 để ảnh thật chiếm tỉ lệ lớn hơn, xem model có bớt lệch sang phong cách mô phỏng không.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
